@@ -1,7 +1,7 @@
 {
   "root": {
     "Network": "Goerli",
-    "RPC": "https://goerli.infura.io/v3/70645f042c3a409599c60f96f6dd9fbc",
+    "RPC": "https://goerli.infura.io/v3/",
     "PlasmaRootChain": "0x2890bA17EfE978480615e330ecB65333b880928e",
     "POSRootChainManager": "0x53Df1D4F98602a04661486AAF433952878706077",
     "DummyToken": "0x24EB81d800786fFAD0F26611868B8d8a02303790",

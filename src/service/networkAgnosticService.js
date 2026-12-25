@@ -9,7 +9,7 @@ const Web3 = require("web3");
 
 let sigUtil = require("eth-sig-util");
 
-const biconomyAPIKey = "N8FkUan7Q.04397fcc-6a14-45c6-b881-8e08b0c11400"; // add your api  key from the dashboard
+const biconomyAPIKey = process.env.REACT_APP_BICONOMY_API_KEY; // add your api  key from the dashboard
 
 const parentChainId = "5"; // chain id of the network tx is signed on
 const maticProvider = "https://rpc-mumbai.matic.today";

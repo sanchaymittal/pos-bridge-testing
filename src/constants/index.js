@@ -7,7 +7,7 @@ import ERC20 from "./abi/ERC20.json";
 import { TOKEN_LIST } from "./TokenAddress.js";
 import CONTRACT_ADDRESS from "./ContractAddress.json";
 
-export const ROOT_PROVIDER = CONTRACT_ADDRESS.root.RPC;
+export const ROOT_PROVIDER = CONTRACT_ADDRESS.root.RPC + process.env.REACT_APP_INFURA_PROJECT_ID;
 export const CHILD_PROVIDER = CONTRACT_ADDRESS.child.RPC;
 
 export const ERC20_ABI = ERC20;
